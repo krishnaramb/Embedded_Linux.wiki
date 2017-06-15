@@ -8,3 +8,7 @@ https://forums.xilinx.com/t5/Embedded-Linux/nfs-mount-problem-on-microblaze/td-p
 
 # How to tar a file
 **tar -czvf name-of-archive.tar.gz /path/to/directory-or-file**
+
+
+# bug in the code 👍 
+http://www.oreilly.com/catalog/errataunconfirmed.csp?isbn=9780596005900
