@@ -3,3 +3,4 @@
 * Posix thread understanding
 * Understanding the semantics and mutex--application wise
 * how to do programming in linux
+* set the target.. make a strict routine and follow it
